@@ -1,1 +1,4 @@
 image::https://github.com/ahmed-saleh-asb/python-cisco-automation-SSH-to-devices-list/blob/master/1.png[1]
+image::https://github.com/ahmed-saleh-asb/python-cisco-automation-SSH-to-devices-list/blob/master/2.png[2]
+image::https://github.com/ahmed-saleh-asb/python-cisco-automation-SSH-to-devices-list/blob/master/3.png[3]
+image::https://github.com/ahmed-saleh-asb/python-cisco-automation-SSH-to-devices-list/blob/master/4.png[4]
