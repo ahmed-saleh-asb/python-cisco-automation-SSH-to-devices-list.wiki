@@ -1,1 +1,1 @@
-image::https://drive.google.com/open?id=1dPKom7dhwY41YLY7BZDmP7yPMw95ll-N[https://drive.google.com/open?id=1dPKom7dhwY41YLY7BZDmP7yPMw95ll-N]
+image::https://github.com/ahmed-saleh-asb/python-cisco-automation-SSH-to-devices-list/blob/master/1.png[1]
